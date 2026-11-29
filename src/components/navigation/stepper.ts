@@ -22,6 +22,9 @@ const stepper = {
         modelValue: LogicType.union([LogicType.string(), LogicType.number()])
     },
     name: "Navigation/Stepper",
+    preview: {
+        properties: { items: [{ title: "Address" }, { title: "Shipping" }, { title: "Payment" }] }
+    },
     properties: {
         color,
         defaultValue: LogicType.union([LogicType.string(), LogicType.number()], { description: "The value of the step that should be active when initially rendered." }),

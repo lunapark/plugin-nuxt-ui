@@ -16,6 +16,9 @@ const button = {
         link: "https://ui.nuxt.com/docs/components/button"
     },
     name: "Element/Button",
+    preview: {
+        properties: { label: "Button" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         ...LogicUtil.omit(LinkProps, ["custom"]).properties,

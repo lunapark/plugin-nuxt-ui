@@ -12,6 +12,9 @@ const chatShimmer = {
         link: "https://ui.nuxt.com/docs/components/chat-shimmer"
     },
     name: "Chat/ChatShimmer",
+    preview: {
+        properties: { text: "Thinking..." }
+    },
     properties: {
         duration: LogicType.number({ default: 2, description: "The duration of the shimmer animation in seconds." }),
         spread: LogicType.number({ default: 2, description: "The spread multiplier for the shimmer highlight, scaled by text length." }),

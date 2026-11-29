@@ -49,6 +49,9 @@ const navigationMenu = {
         modelValue: MaybeArray(LogicType.string())
     },
     name: "Navigation/NavigationMenu",
+    preview: {
+        properties: { items: [{ label: "Home" }, { label: "Docs" }, { label: "Blog" }] }
+    },
     properties: {
         ...LogicUtil.omit(LinkProps, ["type", "raw", "custom"]).properties,
         arrow: LogicType.boolean({ description: "Display an arrow alongside the menu." }),

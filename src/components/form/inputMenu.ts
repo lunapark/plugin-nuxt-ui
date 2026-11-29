@@ -43,6 +43,9 @@ const inputMenu = {
         };
     },
     name: "Form/InputMenu",
+    preview: {
+        properties: { placeholder: "Search..." }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         arrow: LogicType.boolean({ description: "Show arrow icon." }),

@@ -13,6 +13,7 @@ const dashboardPanel = {
     },
     guides: ["dashboard"],
     name: "Dashboard/DashboardPanel",
+    preview: false,
     properties: {
         defaultSize: LogicType.number({ description: "The default size of the panel." }),
         id: LogicType.string({ description: "The id of the panel." }),

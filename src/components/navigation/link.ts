@@ -20,6 +20,9 @@ const link = {
         link: "https://ui.nuxt.com/docs/components/link"
     },
     name: "Navigation/Link",
+    preview: {
+        slots: { default: "Link" }
+    },
     properties: {
         ...NuxtLinkProps.properties,
         active: LogicType.boolean({ description: "Force the link to be active independent of the current route." }),

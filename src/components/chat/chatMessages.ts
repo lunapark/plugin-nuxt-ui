@@ -18,6 +18,9 @@ const chatMessages = {
         link: "https://ui.nuxt.com/docs/components/chat-messages"
     },
     name: "Chat/ChatMessages",
+    preview: {
+        properties: { messages: [{ id: "1", parts: [{ text: "Hi there!", type: "text" }], role: "user" }, { id: "2", parts: [{ text: "Hello! How can I help you?", type: "text" }], role: "assistant" }] }
+    },
     properties: {
         assistant: LogicUtil.pick(ChatMessageProps, ["variant", "icon", "avatar", "side", "actions"]),
         autoScroll: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display an auto scroll button." }),

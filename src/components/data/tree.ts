@@ -37,6 +37,10 @@ export const tree = {
         };
     },
     name: "Data/Tree",
+    preview: {
+        properties: { items: [{ children: [{ label: "index.ts" }], defaultExpanded: true, label: "src" }, { label: "package.json" }] },
+        width: 200
+    },
     properties: {
         bubbleSelect: LogicType.boolean({ description: "When `true`, selecting children will update the parent state." }),
         collapsedIcon: iconType({ description: "The icon displayed when a parent node is collapsed." }),

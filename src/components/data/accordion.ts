@@ -30,6 +30,10 @@ const accordion = {
         };
     },
     name: "Data/Accordion",
+    preview: {
+        properties: { items: [{ content: "Content of section 1", label: "Section 1" }, { content: "Content of section 2", label: "Section 2" }] },
+        width: 240
+    },
     properties: {
         collapsible: LogicType.boolean({ description: "When type is \"single\", allows closing content when clicking trigger for an open item.\nWhen type is \"multiple\", this prop has no effect." }),
         defaultValue: LogicType.union([LogicType.string(), LogicType.array(LogicType.string())], { description: "The default active value of the item(s).\n\nUse when you do not need to control the state of the item(s)." }),

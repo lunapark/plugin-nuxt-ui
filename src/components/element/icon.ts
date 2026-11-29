@@ -12,6 +12,9 @@ const icon = {
         link: "https://ui.nuxt.com/docs/components/icon"
     },
     name: "Element/Icon",
+    preview: {
+        properties: { icon: "i-material-symbols:star-outline-rounded" }
+    },
     properties: {
         icon: iconType(),
         mode: LogicType.string({ enum: ["style", "bg", "mask", "svg"] })

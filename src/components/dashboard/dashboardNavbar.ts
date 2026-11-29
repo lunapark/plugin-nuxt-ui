@@ -15,6 +15,10 @@ const dashboardNavbar = {
     },
     guides: ["dashboard"],
     name: "Dashboard/DashboardNavbar",
+    preview: {
+        properties: { title: "Dashboard" },
+        width: 320
+    },
     properties: {
         icon: iconType({ description: "The icon displayed next to the title." }),
         title: LogicType.string(),

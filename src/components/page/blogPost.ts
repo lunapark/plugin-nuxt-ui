@@ -20,6 +20,9 @@ const blogPost = {
     },
     guides: ["lists"],
     name: "Page/BlogPost",
+    preview: {
+        properties: { date: "2026-01-01", description: "Description text", image: "https://picsum.photos/seed/blog/320/180", title: "Blog post title" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         authors: LogicType.array(UserProps, { description: "The authors of the blog post." }),

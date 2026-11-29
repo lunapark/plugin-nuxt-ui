@@ -23,6 +23,7 @@ const dashboardSearch = {
         searchTerm: LogicType.string()
     },
     name: "Dashboard/DashboardSearch",
+    preview: false,
     properties: {
         ...LogicUtil.pick(ModalProps, ["title", "description", "overlay", "transition", "content", "dismissible", "fullscreen", "modal", "portal"]).properties,
         autofocus: LogicType.boolean({ description: "Automatically focus the input when component is mounted." }),

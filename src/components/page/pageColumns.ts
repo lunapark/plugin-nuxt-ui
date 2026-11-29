@@ -13,6 +13,7 @@ const pageColumns = {
     },
     guides: ["lists"],
     name: "Page/PageColumns",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void()

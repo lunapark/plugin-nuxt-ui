@@ -16,6 +16,9 @@ const chatMessage = {
         link: "https://ui.nuxt.com/docs/components/chat-message"
     },
     name: "Chat/ChatMessage",
+    preview: {
+        properties: { content: "Hello! How can I help you?" }
+    },
     properties: {
         ...UIMessage.properties,
         actions: LogicType.array(LogicType.union([ButtonProps]), { description: "Display a list of actions under the message." }),

@@ -24,6 +24,9 @@ const table = {
     },
     llm,
     name: "Data/Table",
+    preview: {
+        properties: { data: [{ name: "Alice", role: "Admin" }, { name: "Bob", role: "User" }] }
+    },
     properties: {
         caption: LogicType.string(),
         columns: LogicType.array(TableColumn),

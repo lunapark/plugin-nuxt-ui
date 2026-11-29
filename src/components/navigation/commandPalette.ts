@@ -52,6 +52,9 @@ const commandPalette = {
         searchTerm: LogicType.string()
     },
     name: "Navigation/CommandPalette",
+    preview: {
+        properties: { groups: [{ id: "actions", items: [{ label: "New file" }, { label: "Settings" }], label: "Actions" }] }
+    },
     properties: {
         autofocus: LogicType.boolean({ description: "Automatically focus the input when component is mounted." }),
         back: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a button to navigate back in history." }),

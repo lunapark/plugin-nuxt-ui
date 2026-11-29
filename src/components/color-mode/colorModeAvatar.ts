@@ -13,6 +13,9 @@ const colorModeAvatar = {
         link: "https://ui.nuxt.com/docs/components/color-mode-avatar"
     },
     name: "ColorMode/ColorModeAvatar",
+    preview: {
+        properties: { dark: "https://i.pravatar.cc/64?img=4", light: "https://i.pravatar.cc/64?img=5" }
+    },
     properties: {
         ...LogicUtil.omit(AvatarProps, ["src"]).properties,
         dark: LogicType.string(),

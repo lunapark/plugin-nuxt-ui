@@ -17,6 +17,7 @@ const modal = {
         open: LogicType.boolean()
     },
     name: "Overlay/Modal",
+    preview: false,
     properties: {
         close: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a close button to dismiss the modal." }),
         closeIcon: iconType({ description: "The icon displayed in the close button." }),

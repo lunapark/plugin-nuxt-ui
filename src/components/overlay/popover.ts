@@ -44,6 +44,7 @@ export const popover: TComponent = {
         open: LogicType.boolean()
     },
     name: "Overlay/Popover",
+    preview: false,
     properties: {
         arrow: LogicType.union([LogicType.boolean(), PopoverArrowProps], { description: "Display an arrow alongside the popover." }),
         closeDelay: LogicType.number({ description: "The duration from when the mouse leaves the trigger or content until the hover card closes." }),

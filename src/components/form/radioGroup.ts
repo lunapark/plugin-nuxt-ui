@@ -30,6 +30,9 @@ const radioGroup = {
         modelValue: AcceptableValues
     },
     name: "Form/RadioGroup",
+    preview: {
+        properties: { items: ["Option 1", "Option 2", "Option 3"] }
+    },
     properties: {
         color,
         descriptionKey: LogicType.union([LogicType.string(), LogicType.number()], { default: "description", description: "When `items` is an array of objects, select the field to use as the description." }),

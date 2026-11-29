@@ -20,6 +20,7 @@ const dashboardSidebar = {
         open: LogicType.boolean()
     },
     name: "Dashboard/DashboardSidebar",
+    preview: false,
     properties: {
         autoClose: LogicType.boolean({ description: "Automatically close when route changes." }),
         collapsedSize: LogicType.number({ description: "The size of the panel when collapsed." }),

@@ -34,6 +34,9 @@ const pricingTable = {
         link: "https://ui.nuxt.com/docs/components/pricing-table"
     },
     name: "Page/PricingTable",
+    preview: {
+        properties: { tiers: [{ id: "free", price: "$0", title: "Free" }, { id: "pro", price: "$9", title: "Pro" }] }
+    },
     properties: {
         caption: LogicType.string({ description: "The caption to display above the table." }),
         sections: LogicType.array(PricingTableSection, { description: "The sections of features to display in the table." }),

@@ -13,6 +13,7 @@ const avatarGroup = {
         link: "https://ui.nuxt.com/docs/components/avatar-group"
     },
     name: "Element/AvatarGroup",
+    preview: false,
     properties: {
         color: { ...color, default: "neutral" },
         max: LogicType.number({ description: "The maximum number of avatars to display." }),

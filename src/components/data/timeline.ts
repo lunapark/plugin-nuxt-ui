@@ -28,6 +28,9 @@ export const timeline = {
         modelValue: LogicType.union([LogicType.string(), LogicType.number()])
     },
     name: "Data/Timeline",
+    preview: {
+        properties: { items: [{ date: "Jan 2026", title: "Created" }, { date: "Feb 2026", title: "Released" }] }
+    },
     properties: {
         color,
         defaultValue: LogicType.union([LogicType.string(), LogicType.number()]),

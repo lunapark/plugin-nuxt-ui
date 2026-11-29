@@ -41,6 +41,7 @@ const contextMenu = {
         "update:open": LogicType.object({ value: LogicType.boolean() })
     },
     name: "Overlay/ContextMenu",
+    preview: false,
     properties: {
         checkedIcon: iconType({ description: "The icon displayed when an item is checked." }),
         content: PopoverContentProps,

@@ -15,6 +15,9 @@ const pricingPlans = {
     },
     guides: ["lists"],
     name: "Page/PricingPlans",
+    preview: {
+        properties: { plans: [{ price: "$0", title: "Free" }, { price: "$9", title: "Pro" }] }
+    },
     properties: {
         compact: LogicType.boolean({ description: "When `true`, the plans will be displayed without gap." }),
         orientation,

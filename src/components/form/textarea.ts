@@ -18,6 +18,9 @@ const textarea = {
         modelValue: LogicType.string()
     },
     name: "Form/Textarea",
+    preview: {
+        properties: { placeholder: "Placeholder" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         autocomplete: LogicType.string(),

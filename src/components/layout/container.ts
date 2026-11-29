@@ -13,6 +13,7 @@ const container = {
     },
     guides: ["site-layout"],
     name: "Layout/Container",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void()

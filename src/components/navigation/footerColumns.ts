@@ -27,6 +27,9 @@ const footerColumns = {
         link: "https://ui.nuxt.com/docs/components/footer-columns"
     },
     name: "Navigation/FooterColumns",
+    preview: {
+        properties: { columns: [{ children: [{ label: "Docs" }, { label: "Blog" }], label: "Resources" }, { children: [{ label: "About" }, { label: "Contact" }], label: "Company" }] }
+    },
     properties: {
         columns: LogicType.array(FooterColumn)
     },

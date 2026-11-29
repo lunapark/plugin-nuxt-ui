@@ -14,6 +14,9 @@ const avatar = {
         link: "https://ui.nuxt.com/docs/components/avatar"
     },
     name: "Element/Avatar",
+    preview: {
+        properties: { alt: "Avatar", src: "https://i.pravatar.cc/64?img=1" }
+    },
     properties: {
         alt: LogicType.string(),
         chip: LogicType.boolean(),

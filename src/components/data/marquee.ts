@@ -13,6 +13,10 @@ export const marquee = {
         link: "https://ui.nuxt.com/docs/components/marquee"
     },
     name: "Data/Marquee",
+    preview: {
+        slots: { default: "Marquee" },
+        width: 240
+    },
     properties: {
         orientation: { ...orientation, description: "The orientation of the marquee." },
         overlay: LogicType.boolean({ description: "Display an overlay on the marquee." }),

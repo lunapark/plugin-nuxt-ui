@@ -20,6 +20,9 @@ const pageLinks = {
         link: "https://ui.nuxt.com/docs/components/page-links"
     },
     name: "Page/PageLinks",
+    preview: {
+        properties: { links: [{ label: "Edit this page" }, { label: "Report an issue" }], title: "Links" }
+    },
     properties: {
         links: LogicType.array(PageLink),
         title: LogicType.string()

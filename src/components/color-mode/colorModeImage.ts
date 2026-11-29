@@ -11,6 +11,9 @@ const colorModeImage = {
         link: "https://ui.nuxt.com/docs/components/color-mode-image"
     },
     name: "ColorMode/ColorModeImage",
+    preview: {
+        properties: { alt: "Image", dark: "https://picsum.photos/seed/dark/160/90", light: "https://picsum.photos/seed/light/160/90" }
+    },
     properties: {
         alt: LogicType.string(),
         dark: LogicType.string(),

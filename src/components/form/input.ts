@@ -22,6 +22,9 @@ const input = {
         modelValue: LogicType.union([LogicType.string(), LogicType.number()])
     },
     name: "Form/Input",
+    preview: {
+        properties: { placeholder: "Placeholder" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         autocomplete: LogicType.string({ default: "off" }),

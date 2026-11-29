@@ -17,6 +17,9 @@ const empty = {
         link: "https://ui.nuxt.com/docs/components/empty"
     },
     name: "Data/Empty",
+    preview: {
+        properties: { description: "Description text", icon: "i-material-symbols:search-rounded", title: "No results" }
+    },
     properties: {
         actions: LogicType.array(ButtonProps, { description: "Display a list of Button in the body." }),
         avatar: AvatarProps,

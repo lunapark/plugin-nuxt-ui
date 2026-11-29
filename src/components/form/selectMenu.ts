@@ -28,6 +28,9 @@ const selectMenu = {
         open: LogicType.boolean()
     }),
     name: "Form/SelectMenu",
+    preview: {
+        properties: { placeholder: "Select an option" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         arrow: LogicType.boolean({ description: "Show arrow icon." }),

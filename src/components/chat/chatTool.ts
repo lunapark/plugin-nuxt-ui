@@ -19,6 +19,9 @@ const chatTool = {
         open: LogicType.boolean()
     },
     name: "Chat/ChatTool",
+    preview: {
+        properties: { text: "Searching the web" }
+    },
     properties: {
         actions: LogicType.array(ButtonProps, { description: "Display a list of actions next to the trigger." }),
         chevron: LogicType.string({ default: "trailing", description: "The position of the chevron icon.", enum: ["leading", "trailing"] }),

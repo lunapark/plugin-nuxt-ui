@@ -23,6 +23,7 @@ const form = {
     }),
     guides: ["form"],
     name: "Form/Form",
+    preview: false,
     properties: {
         disabled: LogicType.boolean({ description: "Disable all inputs inside the form." }),
         id: LogicType.union([LogicType.string(), LogicType.number()]),

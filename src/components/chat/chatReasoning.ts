@@ -18,6 +18,9 @@ const chatReasoning = {
         open: LogicType.boolean()
     },
     name: "Chat/ChatReasoning",
+    preview: {
+        properties: { duration: 3 }
+    },
     properties: {
         autoCloseDelay: LogicType.number({ default: 500, description: "Delay in milliseconds before auto-closing when streaming ends." }),
         autoOpen: LogicType.boolean({ description: "Whether to automatically open when streaming starts." }),

@@ -15,6 +15,10 @@ const separator = {
         link: "https://ui.nuxt.com/docs/components/separator"
     },
     name: "Element/Separator",
+    preview: {
+        properties: { label: "or" },
+        width: 240
+    },
     properties: {
         avatar: AvatarProps,
         color,

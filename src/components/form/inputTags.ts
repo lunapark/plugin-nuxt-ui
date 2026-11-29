@@ -25,6 +25,9 @@ const inputTags = {
         modelValue: LogicType.array(InputTagItem)
     },
     name: "Form/InputTags",
+    preview: {
+        properties: { modelValue: ["Vue", "Nuxt"], placeholder: "Add tag" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         addOnBlur: LogicType.boolean({ description: "Allow adding tags on blur." }),

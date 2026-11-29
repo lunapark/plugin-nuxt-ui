@@ -13,6 +13,7 @@ const dashboardToolbar = {
     },
     guides: ["dashboard"],
     name: "Dashboard/DashboardToolbar",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void(),

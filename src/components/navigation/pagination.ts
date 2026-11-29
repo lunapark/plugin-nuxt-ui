@@ -12,6 +12,9 @@ const pagination = {
         page: LogicType.number({ description: "The controlled value of the current page." })
     },
     name: "Navigation/Pagination",
+    preview: {
+        properties: { total: 50 }
+    },
     properties: {
         activeColor: { ...color, description: "The color of the active pagination controls." },
         activeVariant: { ...variant, description: "The variant of the active pagination controls." },

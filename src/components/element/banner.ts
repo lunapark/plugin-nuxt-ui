@@ -20,6 +20,9 @@ const banner = {
         close: LogicType.void()
     },
     name: "Element/Banner",
+    preview: {
+        properties: { title: "Banner title" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         actions: LogicType.array(ButtonProps, { description: "Display a list of actions next to the title." }),

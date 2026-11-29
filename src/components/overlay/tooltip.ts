@@ -39,6 +39,7 @@ export const tooltip: TComponent = {
         open: LogicType.boolean()
     },
     name: "Overlay/Tooltip",
+    preview: false,
     properties: {
         arrow: LogicType.union([LogicType.boolean(), TooltipArrowProps], { description: "Display an arrow alongside the tooltip." }),
         content: TooltipContentProps,

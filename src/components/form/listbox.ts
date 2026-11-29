@@ -25,6 +25,9 @@ const listbox = {
         modelValue: props.multiple?.value ? LogicType.array(AcceptableValues) : AcceptableValues
     }),
     name: "Form/Listbox",
+    preview: {
+        properties: { items: ["Option 1", "Option 2", "Option 3"] }
+    },
     properties: {
         autofocus: LogicType.boolean(),
         autofocusDelay: LogicType.number(),

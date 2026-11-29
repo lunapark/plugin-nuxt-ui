@@ -13,6 +13,7 @@ const dashboardGroup = {
     },
     guides: ["dashboard"],
     name: "Dashboard/DashboardGroup",
+    preview: false,
     properties: {
         persistent: LogicType.boolean({ description: "Whether to persist the size in the storage." }),
         storage: LogicType.string({ default: "cookie", description: "The storage to use for the size.", enum: ["cookie", "local"] }),

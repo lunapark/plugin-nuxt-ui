@@ -13,6 +13,7 @@ const fieldGroup = {
         link: "https://ui.nuxt.com/docs/components/field-group"
     },
     name: "Element/FieldGroup",
+    preview: false,
     properties: {
         orientation: { ...orientation, description: "The orientation the buttons are laid out." },
         size

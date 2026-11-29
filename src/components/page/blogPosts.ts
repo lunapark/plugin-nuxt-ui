@@ -15,6 +15,9 @@ const blogPosts = {
     },
     guides: ["lists"],
     name: "Page/BlogPosts",
+    preview: {
+        properties: { posts: [{ description: "Description text", title: "First post" }, { description: "Description text", title: "Second post" }] }
+    },
     properties: {
         orientation: { ...orientation, description: "The orientation of the blog posts." },
         posts: LogicType.array(BlogPostProps)

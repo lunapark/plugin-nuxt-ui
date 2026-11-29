@@ -17,6 +17,9 @@ const pricingPlan = {
     },
     guides: ["lists"],
     name: "Page/PricingPlan",
+    preview: {
+        properties: { billingCycle: "/month", button: { label: "Get started" }, description: "For growing teams", price: "$9", title: "Pro" }
+    },
     properties: {
         badge: LogicType.union([LogicType.string(), BadgeProps], { description: "Display a badge next to the title." }),
         billingCycle: LogicType.string({ description: "The unit price period that appears next to the price." }),

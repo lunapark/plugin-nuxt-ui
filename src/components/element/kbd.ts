@@ -13,6 +13,9 @@ const kbd = {
         link: "https://ui.nuxt.com/docs/components/kbd"
     },
     name: "Element/Kbd",
+    preview: {
+        properties: { value: "K" }
+    },
     properties: {
         color,
         size,

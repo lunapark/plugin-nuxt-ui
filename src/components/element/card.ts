@@ -13,6 +13,9 @@ const card = {
         link: "https://ui.nuxt.com/docs/components/card"
     },
     name: "Element/Card",
+    preview: {
+        properties: { description: "Description text", title: "Title" }
+    },
     properties: {
         description: LogicType.string(),
         title: LogicType.string(),

@@ -15,6 +15,9 @@ const badge = {
         link: "https://ui.nuxt.com/docs/components/badge"
     },
     name: "Element/Badge",
+    preview: {
+        properties: { label: "Badge" }
+    },
     properties: {
         ...ComponentIconsProps.properties,
         color,

@@ -14,6 +14,9 @@ const pageHeader = {
     },
     guides: ["page"],
     name: "Page/PageHeader",
+    preview: {
+        properties: { description: "Description text", headline: "Headline", title: "Page title" }
+    },
     properties: {
         description: LogicType.string(),
         headline: LogicType.string(),

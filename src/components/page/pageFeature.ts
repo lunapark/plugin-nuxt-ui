@@ -16,6 +16,9 @@ const pageFeature = {
         link: "https://ui.nuxt.com/docs/components/page-feature"
     },
     name: "Page/PageFeature",
+    preview: {
+        properties: { description: "Description text", icon: "i-material-symbols:lightbulb-outline-rounded", title: "Feature" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         description: LogicType.string(),

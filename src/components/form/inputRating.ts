@@ -20,6 +20,9 @@ const inputRating = {
         modelValue: LogicType.number()
     },
     name: "Form/InputRating",
+    preview: {
+        properties: { modelValue: 3 }
+    },
     properties: {
         clearable: LogicType.boolean({ description: "When `true`, clicking the current value resets the rating." }),
         color,

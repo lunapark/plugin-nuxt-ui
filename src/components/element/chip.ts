@@ -13,6 +13,9 @@ const chip = {
         link: "https://ui.nuxt.com/docs/components/chip"
     },
     name: "Element/Chip",
+    preview: {
+        slots: { default: "Inbox" }
+    },
     properties: {
         color,
         inset: LogicType.boolean({ description: "When `true`, keep the chip inside for rounded elements." }),

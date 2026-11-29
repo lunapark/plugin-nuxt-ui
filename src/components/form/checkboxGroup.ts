@@ -28,6 +28,9 @@ const checkboxGroup = {
         modelValue: LogicType.array(LogicType.union([LogicType.string(), LogicType.number(), LogicType.boolean()]))
     },
     name: "Form/CheckboxGroup",
+    preview: {
+        properties: { items: ["Option 1", "Option 2", "Option 3"] }
+    },
     properties: {
         color,
         description: LogicType.string(),

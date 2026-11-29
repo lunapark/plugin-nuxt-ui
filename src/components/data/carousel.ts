@@ -24,6 +24,7 @@ const carousel = {
         select: LogicType.object({ selectedIndex: LogicType.number() })
     },
     name: "Data/Carousel",
+    preview: false,
     properties: {
         active: LogicType.boolean(),
         align: LogicType.string({ default: "center", enum: ["start", "center", "end"] }),

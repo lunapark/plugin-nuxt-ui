@@ -16,6 +16,10 @@ const progress = {
         modelValue: LogicType.number()
     },
     name: "Element/Progress",
+    preview: {
+        properties: { modelValue: 60 },
+        width: 240
+    },
     properties: {
         animation,
         color,

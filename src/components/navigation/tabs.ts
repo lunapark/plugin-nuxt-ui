@@ -31,6 +31,9 @@ const tabs = {
         modelValue: LogicType.union([LogicType.string(), LogicType.number()])
     },
     name: "Navigation/Tabs",
+    preview: {
+        properties: { items: [{ label: "Account" }, { label: "Password" }] }
+    },
     properties: {
         activationMode: LogicType.string({ default: "automatic", description: "Whether a tab is activated automatically (on focus) or manually (on click).", enum: ["automatic", "manual"] }),
         color,

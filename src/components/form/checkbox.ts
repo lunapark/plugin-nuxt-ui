@@ -21,6 +21,9 @@ const checkbox = {
         modelValue: LogicType.boolean()
     },
     name: "Form/Checkbox",
+    preview: {
+        properties: { label: "Checkbox" }
+    },
     properties: {
         color,
         description: LogicType.string(),

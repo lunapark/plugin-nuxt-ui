@@ -40,6 +40,7 @@ const splitter = {
         resize: LogicType.object({ index: LogicType.number(), prevSize: LogicType.number({ optional: true }), size: LogicType.number() })
     },
     name: "Layout/Splitter",
+    preview: false,
     properties: {
         autoSaveId: LogicType.string({ description: "Unique id used to persist the layout in local storage." }),
         disabled: LogicType.boolean({ description: "Disable resizing." }),

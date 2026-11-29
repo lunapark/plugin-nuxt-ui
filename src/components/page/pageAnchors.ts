@@ -20,6 +20,9 @@ const pageAnchors = {
         link: "https://ui.nuxt.com/docs/components/page-anchors"
     },
     name: "Page/PageAnchors",
+    preview: {
+        properties: { links: [{ label: "Documentation" }, { label: "Components" }] }
+    },
     properties: {
         links: LogicType.array(PageAnchor, { description: "The links to display in the anchors." })
     },

@@ -22,6 +22,7 @@ const sidebar = {
         open: LogicType.boolean()
     },
     name: "Layout/Sidebar",
+    preview: false,
     properties: {
         breakpoint: LogicType.string({ default: "lg", description: "The breakpoint below which the sidebar renders as a menu.", enum: ["sm", "md", "lg", "xl", "2xl"] }),
         close: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a close button in the mobile menu." }),

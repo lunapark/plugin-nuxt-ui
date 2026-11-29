@@ -26,6 +26,9 @@ const changelogVersions = {
     },
     guides: ["lists"],
     name: "Page/ChangelogVersions",
+    preview: {
+        properties: { versions: [{ date: "2026-02-01", title: "v1.1.0" }, { date: "2026-01-01", title: "v1.0.0" }] }
+    },
     properties: {
         indicator: LogicType.boolean({ description: "Display an indicator bar on the left." }),
         indicatorMotion: LogicType.union([LogicType.boolean(), SpringOptions], { description: "Enable scrolling motion effect on the indicator bar." }),

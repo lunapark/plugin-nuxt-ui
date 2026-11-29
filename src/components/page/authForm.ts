@@ -67,6 +67,9 @@ const authForm = {
         };
     },
     name: "Page/AuthForm",
+    preview: {
+        properties: { description: "Enter your credentials", fields: [{ label: "Email", name: "email", placeholder: "Enter your email", type: "email" }, { label: "Password", name: "password", placeholder: "Enter your password", type: "password" }], title: "Login" }
+    },
     properties: {
         description: LogicType.string(),
         disabled: LogicType.boolean(),

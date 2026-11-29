@@ -16,6 +16,9 @@ const pageSection = {
         link: "https://ui.nuxt.com/docs/components/page-section"
     },
     name: "Page/PageSection",
+    preview: {
+        properties: { description: "Description text", headline: "Headline", links: [{ label: "Learn more" }], title: "Section title" }
+    },
     properties: {
         description: LogicType.string(),
         features: LogicType.array(PageFeatureProps, { description: "Display a list of PageFeature under the description." }),

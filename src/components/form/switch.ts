@@ -18,6 +18,9 @@ const switch_ = {
         modelValue: LogicType.boolean()
     },
     name: "Form/Switch",
+    preview: {
+        properties: { label: "Switch" }
+    },
     properties: {
         checkedIcon: iconType({ description: "Icon when the switch is checked." }),
         color,

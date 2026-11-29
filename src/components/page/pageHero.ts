@@ -14,6 +14,9 @@ const pageHero = {
         link: "https://ui.nuxt.com/docs/components/page-hero"
     },
     name: "Page/PageHero",
+    preview: {
+        properties: { description: "Description text", headline: "Headline", links: [{ label: "Get started" }], title: "Hero title" }
+    },
     properties: {
         description: LogicType.string(),
         headline: LogicType.string(),

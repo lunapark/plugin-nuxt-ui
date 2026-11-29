@@ -13,6 +13,7 @@ const page = {
     },
     guides: ["page"],
     name: "Page/Page",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void(),

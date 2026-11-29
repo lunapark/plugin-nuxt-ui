@@ -17,6 +17,7 @@ const scrollArea = {
         scroll: LogicType.boolean()
     },
     name: "Layout/ScrollArea",
+    preview: false,
     properties: {
         items: LogicType.array(LogicType.unknown(), { description: "Items to render through the default slot. Required for virtualization." }),
         orientation: { ...orientation, default: "vertical" },

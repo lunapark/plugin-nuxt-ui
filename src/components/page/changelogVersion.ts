@@ -19,6 +19,9 @@ const changelogVersion = {
     },
     guides: ["lists"],
     name: "Page/ChangelogVersion",
+    preview: {
+        properties: { date: "2026-01-01", description: "Description text", title: "v1.0.0" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         authors: LogicType.array(UserProps, { description: "The authors of the changelog version." }),

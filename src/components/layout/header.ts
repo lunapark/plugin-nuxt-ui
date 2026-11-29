@@ -18,6 +18,10 @@ const header = {
         open: LogicType.boolean()
     },
     name: "Layout/Header",
+    preview: {
+        properties: { title: "Title" },
+        width: 320
+    },
     properties: {
         autoClose: LogicType.boolean({ description: "Automatically close when route changes." }),
         menu: menuProp,

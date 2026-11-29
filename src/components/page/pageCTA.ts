@@ -15,6 +15,9 @@ const pageCTA = {
         link: "https://ui.nuxt.com/docs/components/page-cta"
     },
     name: "Page/PageCTA",
+    preview: {
+        properties: { description: "Description text", links: [{ label: "Get started" }], title: "Call to action" }
+    },
     properties: {
         description: LogicType.string(),
         links: LogicType.array(ButtonProps, { description: "Display a list of Button under the description." }),

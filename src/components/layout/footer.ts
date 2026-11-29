@@ -12,6 +12,7 @@ const footer = {
     },
     guides: ["site-layout"],
     name: "Layout/Footer",
+    preview: false,
     properties: {},
     slots: {
         bottom: LogicType.void(),

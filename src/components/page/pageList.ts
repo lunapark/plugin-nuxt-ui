@@ -11,6 +11,7 @@ const pageList = {
         link: "https://ui.nuxt.com/docs/components/page-list"
     },
     name: "Page/PageList",
+    preview: false,
     properties: {
         divide: LogicType.boolean()
     },

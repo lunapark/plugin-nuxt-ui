@@ -18,6 +18,7 @@ export const slideover: TComponent = {
         open: LogicType.boolean()
     },
     name: "Overlay/Slideover",
+    preview: false,
     properties: {
         close: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a close button to dismiss the slideover." }),
         closeIcon: iconType({ description: "The icon displayed in the close button." }),

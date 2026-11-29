@@ -15,6 +15,9 @@ const formField = {
     },
     guides: ["form"],
     name: "Form/FormField",
+    preview: {
+        properties: { description: "Description text", label: "Label" }
+    },
     properties: {
         description: LogicType.string(),
         eagerValidation: LogicType.boolean({ description: "Validate on input immediately instead of on blur." }),

@@ -13,6 +13,7 @@ const collapsible = {
         open: LogicType.boolean()
     },
     name: "Element/Collapsible",
+    preview: false,
     properties: {
         defaultOpen: LogicType.boolean({ description: "Initial open state." }),
         disabled: LogicType.boolean({ description: "When true, prevents user interaction." }),

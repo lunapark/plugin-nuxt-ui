@@ -16,6 +16,10 @@ const slider = {
         modelValue: LogicType.union([LogicType.number(), LogicType.array(LogicType.number())])
     },
     name: "Form/Slider",
+    preview: {
+        properties: { modelValue: 50 },
+        width: 160
+    },
     properties: {
         color,
         disabled: LogicType.boolean(),

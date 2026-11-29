@@ -19,6 +19,9 @@ const pageLogos = {
         link: "https://ui.nuxt.com/docs/components/page-logos"
     },
     name: "Page/PageLogos",
+    preview: {
+        properties: { items: ["i-material-symbols:rocket-launch-outline-rounded", "i-material-symbols:bolt-outline-rounded", "i-material-symbols:diamond-outline-rounded"], title: "Trusted by" }
+    },
     properties: {
         items: LogicType.array(PageLogoItem),
         marquee: LogicType.union([LogicType.boolean(), MarqueeProps]),

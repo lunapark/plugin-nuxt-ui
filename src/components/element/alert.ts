@@ -19,6 +19,9 @@ const alert = {
         "update:open": LogicType.object({ value: LogicType.boolean() })
     },
     name: "Element/Alert",
+    preview: {
+        properties: { description: "Description text", title: "Title" }
+    },
     properties: {
         actions: LogicType.array(ButtonProps, { description: "Display a list of actions:\n- under the title and description when orientation is `vertical`\n- next to the close button when orientation is `horizontal`" }),
         avatar: AvatarProps,

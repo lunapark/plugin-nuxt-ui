@@ -12,6 +12,7 @@ const pageGrid = {
     },
     guides: ["lists"],
     name: "Page/PageGrid",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void()

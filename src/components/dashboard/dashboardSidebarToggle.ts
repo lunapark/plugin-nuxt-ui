@@ -15,6 +15,7 @@ const dashboardSidebarToggle = {
     },
     guides: ["dashboard"],
     name: "Dashboard/DashboardSidebarToggle",
+    preview: false,
     properties: {
         ...ButtonProps.properties,
         side: LogicType.string({ default: "left", enum: ["left", "right"] })

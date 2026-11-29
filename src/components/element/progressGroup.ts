@@ -23,6 +23,10 @@ const progressGroup = {
         link: "https://ui.nuxt.com/docs/components/progress-group"
     },
     name: "Element/ProgressGroup",
+    preview: {
+        properties: { items: [{ color: "primary", label: "Docs", value: 40 }, { color: "success", label: "Media", value: 25 }], max: 100 },
+        width: 240
+    },
     properties: {
         color,
         items: LogicType.array(ProgressGroupItem, { description: "The segments of the progress bar." }),

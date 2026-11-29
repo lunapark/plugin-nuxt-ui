@@ -24,6 +24,9 @@ const breadcrumb = {
         link: "https://ui.nuxt.com/docs/components/breadcrumb"
     },
     name: "Navigation/Breadcrumb",
+    preview: {
+        properties: { items: [{ label: "Home" }, { label: "Docs" }, { label: "Components" }] }
+    },
     properties: {
         color,
         items: LogicType.array(BreadcrumbItem),

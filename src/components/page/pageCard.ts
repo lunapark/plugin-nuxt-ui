@@ -17,6 +17,9 @@ const pageCard = {
     },
     guides: ["lists"],
     name: "Page/PageCard",
+    preview: {
+        properties: { description: "Description text", icon: "i-material-symbols:lightbulb-outline-rounded", title: "Title" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         description: LogicType.string(),

@@ -19,6 +19,7 @@ export const toast: TComponent = {
         open: LogicType.boolean()
     },
     name: "Overlay/Toast",
+    preview: false,
     properties: {
         actions: LogicType.array(ButtonProps, { description: "Display a list of actions." }),
         avatar: AvatarProps,

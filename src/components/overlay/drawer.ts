@@ -18,6 +18,7 @@ const drawer = {
         open: LogicType.boolean()
     },
     name: "Overlay/Drawer",
+    preview: false,
     properties: {
         activeSnapPoint: LogicType.union([LogicType.string(), LogicType.number()]),
         close: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a close button to dismiss the drawer." }),

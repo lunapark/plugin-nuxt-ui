@@ -13,6 +13,7 @@ const pageAside = {
     },
     guides: ["page"],
     name: "Page/PageAside",
+    preview: false,
     properties: {},
     slots: {
         bottom: LogicType.void(),

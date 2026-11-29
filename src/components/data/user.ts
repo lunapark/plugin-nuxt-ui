@@ -20,6 +20,9 @@ export const user = {
         click: LogicType.object({ event: LogicType.interface("MouseEvent") })
     },
     name: "Data/User",
+    preview: {
+        properties: { avatar: { src: "https://i.pravatar.cc/64?img=3" }, description: "Developer", name: "Jane Doe" }
+    },
     properties: {
         ...LogicUtil.pick(LinkProps, ["to", "target"]).properties,
         avatar: AvatarProps,

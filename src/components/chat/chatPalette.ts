@@ -12,6 +12,7 @@ const chatPalette = {
         link: "https://ui.nuxt.com/docs/components/chat-palette"
     },
     name: "Chat/ChatPalette",
+    preview: false,
     properties: {},
     slots: {
         default: LogicType.void(),

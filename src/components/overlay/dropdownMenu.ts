@@ -43,6 +43,7 @@ const dropdownMenu = {
         open: LogicType.boolean()
     },
     name: "Overlay/DropdownMenu",
+    preview: false,
     properties: {
         arrow: LogicType.boolean({ description: "Display an arrow alongside the menu." }),
         checkedIcon: iconType({ description: "The icon displayed when an item is checked." }),

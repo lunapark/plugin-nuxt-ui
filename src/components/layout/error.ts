@@ -16,6 +16,10 @@ const error = {
     },
     guides: ["site-layout"],
     name: "Layout/Error",
+    preview: {
+        properties: { error: { message: "The page you are looking for does not exist.", statusCode: 404, statusMessage: "Page not found" } },
+        style: "min-height: 0"
+    },
     properties: {
         clear: LogicType.union([LogicType.boolean(), ButtonProps], { description: "Display a button to clear the error in the links slot." }),
         error: LogicType.object({

@@ -12,6 +12,7 @@ const pageBody = {
     },
     guides: ["page"],
     name: "Page/PageBody",
+    preview: false,
     properties: { },
     slots: {
         default: LogicType.void()
