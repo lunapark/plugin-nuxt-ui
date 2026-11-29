@@ -1,6 +1,6 @@
 {
     "name": "@luna-park/plugin-nuxt-ui",
-    "version": "1.10.0",
+    "version": "1.11.1",
     "private": false,
     "description": "Nuxt UI plugin for Luna Park",
     "keywords": [
@@ -54,7 +54,7 @@
         "@histoire/plugin-vue": "1.0.0-beta.1",
         "@luna-park/design": "^1.7.0",
         "@luna-park/eslint-config": "^1.4.5",
-        "@luna-park/plugin": "^2.6.1",
+        "@luna-park/plugin": "^2.6.2",
         "@types/node": "^26.6.6",
         "@vitejs/plugin-vue": "^6.0.10",
         "@vue/tsconfig": "^0.9.1",

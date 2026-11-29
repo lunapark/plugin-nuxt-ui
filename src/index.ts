@@ -16,6 +16,7 @@ import { templates } from "@/templates";
 import { getBuildAppConfig, getFontsHref, getThemeCss } from "@/theme/apply.ts";
 import { internals } from "@/theme/internals.ts";
 import { mountTheme, unmountTheme } from "@/theme/runtime.ts";
+import { internalsSchema } from "@/theme/schema.ts";
 import { resolveSettings } from "@/theme/settings.ts";
 import { colorTokens } from "@/tokens/color.ts";
 import { fontSizeTokens } from "@/tokens/fontSize.ts";
@@ -92,6 +93,7 @@ export default makePlugin({
         }
     },
     internals,
+    internalsSchema,
     lifecycle: {
         mount: ({ config }) => {
             window.__LUNA_PARK__.app.use(ui);
