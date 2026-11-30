@@ -1,0 +1,36 @@
+<!-- @luna { "id": "pricingPage", "type": "page", "path": "/pricing" } -->
+
+<layout>
+<nuxt-ui:Layout.Header title="Acme">
+  <nuxt-ui:Navigation.NavigationMenu :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  <template #right>
+    <nuxt-ui:ColorMode.ColorModeButton />
+    <nuxt-ui:Element.Button label="Log in" to="/login" color="neutral" variant="outline" />
+  </template>
+  <template #body>
+    <nuxt-ui:Navigation.NavigationMenu orientation="vertical" :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  </template>
+</nuxt-ui:Layout.Header>
+<nuxt-ui:Layout.Main>
+  <nuxt-ui:Page.PageSection title="Simple pricing" description="Choose the plan that fits your needs.">
+    <nuxt-ui:Page.PricingTable :tiers="[{id:'free',title:'Free',description:'To try things out.',price:'$0',billingCycle:'/month',button:{label:'Get started',color:'neutral',variant:'subtle'}},{id:'pro',title:'Pro',description:'For professionals.',price:'$19',billingCycle:'/month',button:{label:'Choose Pro'},highlight:true},{id:'team',title:'Team',description:'For growing teams.',price:'$49',billingCycle:'/month',button:{label:'Choose Team',color:'neutral',variant:'subtle'}}]" :sections="[{title:'Features',features:[{title:'Projects',tiers:{free:'1',pro:'10',team:'Unlimited'}},{title:'Members',tiers:{free:'1',pro:'1',team:'10'}},{title:'Custom domain',tiers:{free:false,pro:true,team:true}},{title:'Priority support',tiers:{free:false,pro:false,team:true}}]}]" />
+  </nuxt-ui:Page.PageSection>
+</nuxt-ui:Layout.Main>
+<nuxt-ui:Layout.Footer>
+  <template #left>
+    <txt as="p" style="color:v-bind(plugin/nuxt-ui/ui-text-muted); font-size:v-bind(plugin/nuxt-ui/text-sm);">
+      © Acme
+    </txt>
+  </template>
+</nuxt-ui:Layout.Footer>
+</layout>
+
+<values>
+
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>

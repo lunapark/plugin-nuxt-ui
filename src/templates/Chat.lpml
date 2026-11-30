@@ -1,0 +1,57 @@
+<!-- @luna { "id": "chatPage", "type": "page", "path": "/chat" } -->
+
+<layout>
+<nuxt-ui:Dashboard.DashboardGroup>
+  <nuxt-ui:Dashboard.DashboardSidebar collapsible>
+    <template #header="{ collapsed }">
+      <txt v-if="!collapsed" as="strong">
+        Acme Chat
+      </txt>
+    </template>
+    <template #default="{ collapsed }">
+      <nuxt-ui:Navigation.NavigationMenu :collapsed="collapsed" orientation="vertical" :items="[[{label:'New chat',icon:'lucide:circle-plus',to:'/chat'}],[{label:'Trip to Japan',icon:'lucide:message-circle'},{label:'Dinner ideas',icon:'lucide:message-circle'}]]" />
+    </template>
+  </nuxt-ui:Dashboard.DashboardSidebar>
+  <nuxt-ui:Dashboard.DashboardPanel>
+    <template #header>
+      <nuxt-ui:Dashboard.DashboardNavbar title="New chat">
+        <template #leading>
+          <nuxt-ui:Dashboard.DashboardSidebarCollapse />
+        </template>
+        <template #right>
+          <nuxt-ui:ColorMode.ColorModeButton />
+        </template>
+      </nuxt-ui:Dashboard.DashboardNavbar>
+    </template>
+    <template #body>
+      <div style="display:flex; flex-direction:column; gap:24px; width:100%; max-width:720px; margin:auto;">
+        <txt as="h1" style="color:v-bind(plugin/nuxt-ui/ui-text-highlighted); font-size:v-bind(plugin/nuxt-ui/text-3xl); font-weight:bold;">
+          How can I help you?
+        </txt>
+        <nuxt-ui:Chat.ChatPrompt v-model="prompt" placeholder="Type your message..." variant="subtle">
+          <template #footer>
+            <nuxt-ui:Chat.ChatPromptSubmit status="ready" style="margin-left:auto;" />
+          </template>
+        </nuxt-ui:Chat.ChatPrompt>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <nuxt-ui:Element.Button v-for="suggestion in ['Plan a weekend trip', 'Write a thank-you note', 'Explain a topic simply']" #name="Suggestion" :label="suggestion.value" color="neutral" variant="outline" @click="event/click(suggestion, { text: suggestion.value })" />
+        </div>
+      </div>
+    </template>
+  </nuxt-ui:Dashboard.DashboardPanel>
+</nuxt-ui:Dashboard.DashboardGroup>
+</layout>
+
+<values>
+prompt = variable<string>({name: "Prompt", default: ""});
+</values>
+
+<logic>
+logic main {
+  onSuggestion: event/click(suggestion)
+    out_exec -> setPrompt.in_exec
+
+  setPrompt: variable/set(prompt)
+    in_value = onSuggestion.out_text
+}
+</logic>

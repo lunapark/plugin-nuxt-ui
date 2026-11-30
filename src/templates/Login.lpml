@@ -1,0 +1,26 @@
+<!-- @luna { "id": "loginPage", "type": "page", "path": "/login" } -->
+
+<layout>
+<main style="display:flex; align-items:center; justify-content:center; min-height:100vh; padding:24px;">
+  <nuxt-ui:Page.PageCard style="width:100%; max-width:400px;">
+    <nuxt-ui:Page.AuthForm title="Welcome back" description="Log in to your account." icon="lucide:lock" :fields="[{name:'email',type:'email',label:'Email',placeholder:'you@example.com',required:true},{name:'password',type:'password',label:'Password',placeholder:'Your password',required:true}]" :submit="{label:'Log in'}">
+      <template #footer>
+        <txt as="span">
+          No account yet?
+        </txt>
+        <nuxt-ui:Element.Button label="Sign up" to="/signup" variant="link" />
+      </template>
+    </nuxt-ui:Page.AuthForm>
+  </nuxt-ui:Page.PageCard>
+</main>
+</layout>
+
+<values>
+
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>

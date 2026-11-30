@@ -1,0 +1,33 @@
+<!-- @luna { "id": "changelogPage", "type": "page", "path": "/changelog" } -->
+
+<layout>
+<main style="display:flex; flex-wrap:wrap; min-height:100vh;">
+  <div #name="Intro" style="flex:1 1 320px; background-color:v-bind(plugin/nuxt-ui/ui-bg-muted);">
+    <div style="display:flex; flex-direction:column; align-items:flex-start; gap:16px; position:sticky; top:0; padding:96px 48px;">
+      <txt as="h1" style="color:v-bind(plugin/nuxt-ui/ui-text-highlighted); font-size:v-bind(plugin/nuxt-ui/text-3xl); font-weight:bold;">
+        Changelog
+      </txt>
+      <txt as="p" style="color:v-bind(plugin/nuxt-ui/ui-text-muted);">
+        New features, improvements and fixes in Acme.
+      </txt>
+      <div style="display:flex; gap:8px;">
+        <nuxt-ui:Element.Button label="Documentation" icon="lucide:book-open" to="/docs" color="neutral" variant="outline" />
+        <nuxt-ui:ColorMode.ColorModeButton />
+      </div>
+    </div>
+  </div>
+  <div #name="Versions" style="flex:2 1 480px; min-width:0; padding:96px 48px;">
+    <nuxt-ui:Page.ChangelogVersions :indicator="false" :versions="[{title:'Version 1.2',date:'2026-03-10',description:'Dark mode is here, along with faster page loads.',badge:'Latest'},{title:'Version 1.1',date:'2026-02-12',description:'You can now invite your team and share projects.'},{title:'Version 1.0',date:'2026-01-15',description:'The first version of Acme.'}]" />
+  </div>
+</main>
+</layout>
+
+<values>
+
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>

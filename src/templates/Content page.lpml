@@ -1,0 +1,57 @@
+<!-- @luna { "id": "contentPage", "type": "page", "path": "/docs" } -->
+
+<layout>
+<nuxt-ui:Layout.Header title="Acme">
+  <nuxt-ui:Navigation.NavigationMenu :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  <template #right>
+    <nuxt-ui:ColorMode.ColorModeButton />
+    <nuxt-ui:Element.Button label="Log in" to="/login" color="neutral" variant="outline" />
+  </template>
+  <template #body>
+    <nuxt-ui:Navigation.NavigationMenu orientation="vertical" :items="[{label:'Introduction',icon:'lucide:book-open',to:'/docs'},{label:'Installation',icon:'lucide:download'},{label:'Configuration',icon:'lucide:settings'}]" />
+    <nuxt-ui:Element.Separator />
+    <nuxt-ui:Navigation.NavigationMenu orientation="vertical" :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  </template>
+</nuxt-ui:Layout.Header>
+<nuxt-ui:Layout.Main>
+  <nuxt-ui:Layout.Container>
+    <nuxt-ui:Page.Page>
+      <template #left>
+        <nuxt-ui:Page.PageAside>
+          <nuxt-ui:Navigation.NavigationMenu orientation="vertical" :items="[{label:'Introduction',icon:'lucide:book-open',to:'/docs'},{label:'Installation',icon:'lucide:download'},{label:'Configuration',icon:'lucide:settings'}]" />
+        </nuxt-ui:Page.PageAside>
+      </template>
+      <nuxt-ui:Page.PageHeader headline="Getting started" title="Introduction" description="Learn the basics of Acme." />
+      <nuxt-ui:Page.PageBody>
+        <txt as="p">
+          Write your introduction here. Explain what your product does and who it is for.
+        </txt>
+        <txt as="h2" style="color:v-bind(plugin/nuxt-ui/ui-text-highlighted); font-size:v-bind(plugin/nuxt-ui/text-2xl); font-weight:bold;">
+          First steps
+        </txt>
+        <txt as="p">
+          Describe the first thing your readers should do.
+        </txt>
+        <nuxt-ui:Element.Alert title="Need help?" description="Use an alert to highlight useful information." icon="lucide:info" variant="subtle" />
+      </nuxt-ui:Page.PageBody>
+    </nuxt-ui:Page.Page>
+  </nuxt-ui:Layout.Container>
+</nuxt-ui:Layout.Main>
+<nuxt-ui:Layout.Footer>
+  <template #left>
+    <txt as="p" style="color:v-bind(plugin/nuxt-ui/ui-text-muted); font-size:v-bind(plugin/nuxt-ui/text-sm);">
+      © Acme
+    </txt>
+  </template>
+</nuxt-ui:Layout.Footer>
+</layout>
+
+<values>
+
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>

@@ -1,0 +1,36 @@
+<!-- @luna { "id": "landingPage", "type": "page", "path": "/landing" } -->
+
+<layout>
+<nuxt-ui:Layout.Header title="Acme">
+  <nuxt-ui:Navigation.NavigationMenu :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  <template #right>
+    <nuxt-ui:ColorMode.ColorModeButton />
+    <nuxt-ui:Element.Button label="Log in" to="/login" color="neutral" variant="outline" />
+  </template>
+  <template #body>
+    <nuxt-ui:Navigation.NavigationMenu orientation="vertical" :items="[{label:'Docs',to:'/docs'},{label:'Pricing',to:'/pricing'},{label:'Changelog',to:'/changelog'}]" />
+  </template>
+</nuxt-ui:Layout.Header>
+<nuxt-ui:Layout.Main>
+  <nuxt-ui:Page.PageHero title="Build something great" description="A short sentence that explains what your product does and who it is for." :links="[{label:'Get started',to:'/login'},{label:'Read the docs',to:'/docs',color:'neutral',variant:'subtle'}]" />
+  <nuxt-ui:Page.PageSection title="Everything you need" description="Introduce your main features." :features="[{title:'Fast',description:'Describe your first feature.',icon:'lucide:zap'},{title:'Simple',description:'Describe your second feature.',icon:'lucide:sparkles'},{title:'Secure',description:'Describe your third feature.',icon:'lucide:shield-check'}]" />
+  <nuxt-ui:Page.PageCTA title="Ready to start?" description="Invite your visitors to take the next step." variant="subtle" :links="[{label:'Get started',to:'/login'}]" />
+</nuxt-ui:Layout.Main>
+<nuxt-ui:Layout.Footer>
+  <template #left>
+    <txt as="p" style="color:v-bind(plugin/nuxt-ui/ui-text-muted); font-size:v-bind(plugin/nuxt-ui/text-sm);">
+      © Acme
+    </txt>
+  </template>
+</nuxt-ui:Layout.Footer>
+</layout>
+
+<values>
+
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>

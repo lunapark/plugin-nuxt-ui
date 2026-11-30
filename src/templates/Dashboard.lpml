@@ -1,0 +1,46 @@
+<!-- @luna { "id": "dashboardPage", "type": "page", "path": "/dashboard" } -->
+
+<layout>
+<nuxt-ui:Dashboard.DashboardGroup>
+  <nuxt-ui:Dashboard.DashboardSidebar collapsible>
+    <template #header="{ collapsed }">
+      <txt v-if="!collapsed" as="strong">
+        Acme
+      </txt>
+    </template>
+    <template #default="{ collapsed }">
+      <nuxt-ui:Navigation.NavigationMenu :collapsed="collapsed" orientation="vertical" :items="[{label:'Home',icon:'lucide:house',to:'/dashboard'},{label:'Customers',icon:'lucide:users'},{label:'Settings',icon:'lucide:settings'}]" />
+    </template>
+  </nuxt-ui:Dashboard.DashboardSidebar>
+  <nuxt-ui:Dashboard.DashboardPanel>
+    <template #header>
+      <nuxt-ui:Dashboard.DashboardNavbar title="Home">
+        <template #leading>
+          <nuxt-ui:Dashboard.DashboardSidebarCollapse />
+        </template>
+        <template #right>
+          <nuxt-ui:ColorMode.ColorModeButton />
+        </template>
+      </nuxt-ui:Dashboard.DashboardNavbar>
+    </template>
+    <template #body>
+      <nuxt-ui:Page.PageGrid>
+        <nuxt-ui:Page.PageCard title="1,245" description="Customers" icon="lucide:users" variant="subtle" />
+        <nuxt-ui:Page.PageCard title="$24,084" description="Revenue" icon="lucide:circle-dollar-sign" variant="subtle" />
+        <nuxt-ui:Page.PageCard title="325" description="Orders" icon="lucide:shopping-cart" variant="subtle" />
+      </nuxt-ui:Page.PageGrid>
+      <nuxt-ui:Data.Table :data="orders" :columns="[{accessorKey:'customer',header:'Customer'},{accessorKey:'date',header:'Date'},{accessorKey:'amount',header:'Amount'}]" />
+    </template>
+  </nuxt-ui:Dashboard.DashboardPanel>
+</nuxt-ui:Dashboard.DashboardGroup>
+</layout>
+
+<values>
+orders = variable<{ customer: string; date: string; amount: string; }[]>({name: "Orders", default: [{customer:"Alex Martin",date:"Jan 12",amount:"$120"},{customer:"Sam Lee",date:"Jan 11",amount:"$80"},{customer:"Robin Clark",date:"Jan 10",amount:"$240"}]});
+</values>
+
+<logic>
+logic main {
+
+}
+</logic>
