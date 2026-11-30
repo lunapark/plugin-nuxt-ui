@@ -1,4 +1,5 @@
-import { LogicType, LogicUtil, type TComponent } from "@luna-park/plugin";
+import type { TComponent } from "@luna-park/plugin";
+import { LogicType, LogicUtil } from "@luna-park/plugin";
 import Stepper from "@nuxt/ui/components/Stepper.vue";
 
 import { iconType } from "@/lib/icon.ts";
@@ -15,6 +16,10 @@ const StepperItem = LogicUtil.partial(LogicType.object({
 }));
 
 const stepper = {
+    build: {
+        name: "UStepper"
+    },
+    component: Stepper,
     documentation: {
         link: "https://ui.nuxt.com/docs/components/stepper"
     },

@@ -1,10 +1,15 @@
-import { LogicType, LogicUtil, type TComponent } from "@luna-park/plugin";
+import type { TComponent } from "@luna-park/plugin";
+import { LogicType, LogicUtil } from "@luna-park/plugin";
 import Pagination from "@nuxt/ui/components/Pagination.vue";
 
 import { iconType } from "@/lib/icon.ts";
 import { color, size, variant } from "@/lib/variants.ts";
 
 const pagination = {
+    build: {
+        name: "UPagination"
+    },
+    component: Pagination,
     documentation: {
         link: "https://ui.nuxt.com/docs/components/pagination"
     },
@@ -31,7 +36,6 @@ const pagination = {
         showEdges: LogicType.boolean({ description: "When `true`, always show first page, last page, and ellipsis" }),
         siblingCount: LogicType.number({ default: 2, description: "Number of sibling should be shown around the current page" }),
         size,
-        to: LogicType.string({ description: "A function to render page controls as links." }),
         total: LogicType.number({ description: "Number of items in your list" }),
         variant: { ...variant, default: "outline", description: "The variant of the pagination controls." }
     },
