@@ -1,18 +1,8 @@
-import type { TFileExport, TTemplate } from "@luna-park/plugin";
+import type { TTemplate } from "@luna-park/plugin";
 
-import dashboardTemplate from "@/templates/dashboard.json";
-import dashboardPreview from "@/templates/dashboard.png";
-import landingTemplate from "@/templates/landing.json";
-import landingPreview from "@/templates/landing.png";
+const files = import.meta.glob<string>("./*.lpml", { eager: true, import: "default", query: "?raw" });
 
-export const templates = [
-    {
-        name: "Landing",
-        preview: landingPreview,
-        template: landingTemplate as unknown as TFileExport
-    }, {
-        name: "Dashboard",
-        preview: dashboardPreview,
-        template: dashboardTemplate as unknown as TFileExport
-    }
-] satisfies Array<TTemplate>;
+export const templates = Object.entries(files).map(([path, content]) => ({
+    name: path.slice("./".length, -".lpml".length),
+    files: { [path]: content }
+})) satisfies Array<TTemplate>;

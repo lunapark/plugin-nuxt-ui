@@ -17,7 +17,7 @@ Dashboard components only work together, nested this way:
         </template>
     </nuxt-ui:Dashboard.DashboardSidebar>
     <nuxt-ui:Dashboard.DashboardSearch />
-    <nuxt-ui:Dashboard.DashboardPanel id="home">
+    <nuxt-ui:Dashboard.DashboardPanel #id="home">
         <template #header>
             <nuxt-ui:Dashboard.DashboardNavbar title="Home">
                 <template #leading>
@@ -46,5 +46,5 @@ Dashboard components only work together, nested this way:
 - `DashboardSidebarCollapse` collapses the sidebar on desktop and only works when the sidebar has `collapsible`. Place it in the `header` slot of `DashboardSidebar` or the `leading` slot of `DashboardNavbar`.
 - `DashboardSidebarToggle` opens the sidebar on mobile. It is already rendered by `DashboardSidebar` and `DashboardNavbar`: add it only in their `toggle` slot to customize it.
 - `DashboardSearchButton` opens `DashboardSearch` and can be placed anywhere inside the group, usually in the sidebar. Pass the sidebar's `collapsed` slot value to its `collapsed` prop.
-- Give every `DashboardPanel` an `id` when several pages use panels, so their saved sizes don't conflict.
+- Give every `DashboardPanel` an `#id` when several pages use panels, so their saved sizes don't conflict.
 - Use `Layout.Sidebar` instead of `DashboardSidebar` for a sidebar outside a dashboard.
